@@ -129,6 +129,10 @@ Welcome to the ultimate curated directory of **API gateway security platforms**,
   **AI-Native API Gateway for the Model Context Protocol (MCP)**, Apache-2.0 licensed.  
   Purpose-built for secure AI agent access to enterprise APIs and operational tools. Features multi-tenant RBAC isolation, ArgoCD GitOps integration, and 35+ operational MCP tool connectors. 🤖
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+  **Self-hosted AI API gateway and token relay**, MIT licensed.  
+  Written in Go (Kratos) with a React console. Issues its own API keys to users instead of exposing upstream provider credentials, keeps upstream keys in a managed pool with automatic failover, and enforces per-key RPM/TPM rate limits, with OpenAI and Anthropic compatibility and prepaid usage billing. 🔐
+
 ---
 
 ## 🛠️ How to Contribute
